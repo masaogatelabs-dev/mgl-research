@@ -10,7 +10,12 @@ Masao Gate Labs · 数学研究・AI査読
 
 45頂点の完全グラフの辺を赤と青に塗り分け、すべての辺が同じ色になる5頂点の完全グラフを避けられるかを調べています。固定した近傍条件の下で、一部の候補を計算証明で排除しました。一般の場合の上界45の証明は進行中です。
 
-公開資料の配布先が確定したら、部分証明、MGL内部技術査読、`w009` の再検算例、第413回の96群の検証資料へのリンクをここに掲載します。
+| 資料 | 日本語原本 | 英語版 | 引用情報 |
+| --- | --- | --- | --- |
+| ラムゼー数 R(5,5) の上界探索における部分証明 v0.1.5 | [PDF](editions/MGL_Ramsey_R55_Partial_Proof_v0_1_5_20261130.pdf) | [Web](R55-Partial-Proof.en.md) · [A4 PDF](editions/R55-Partial-Proof-v0.1.5-en.pdf) | [MGL-REF-018](../../citations/README.md#mgl-ref-018) |
+| 第413回 MGL内部技術査読 v0.1.1 | [PDF](editions/MGL_Ramsey_R55_Round413_Technical_Review_v0_1_1_ja_20261130.pdf) | [Web](R55-Round413-Technical-Review.en.md) · [A4 PDF](editions/R55-Round413-Technical-Review-v0.1.1-en.pdf) | [MGL-REF-019](../../citations/README.md#mgl-ref-019) |
+
+技術査読の対象は、原稿の系5と第6.1節です。英語版は2026年12月1日公開。再検算用の `w009` と第413回の96群の検証資料は、配布先が確定した時点でここに案内を追加します。
 
 ## AI査読について
 

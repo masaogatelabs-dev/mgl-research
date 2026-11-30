@@ -10,7 +10,12 @@ Masao Gate Labs · Mathematics and AI-assisted review
 
 We investigate whether the edges of the complete graph on 45 vertices can be colored red and blue without a monochromatic complete graph on five vertices. Under fixed neighborhood conditions, we used computational proofs to rule out some configurations. The proof of the general upper bound of 45 is in progress.
 
-Once the distribution links are ready, this section will link to the partial proof, the MGL internal technical review, the reproducible `w009` example, and the verification materials for the 96 groups in Round 413.
+| Document | English edition | Japanese source | Citation |
+| --- | --- | --- | --- |
+| Partial results toward an upper bound for the Ramsey number R(5,5), v0.1.5 | [Web](R55-Partial-Proof.en.md) · [A4 PDF](editions/R55-Partial-Proof-v0.1.5-en.pdf) | [PDF](editions/MGL_Ramsey_R55_Partial_Proof_v0_1_5_20261130.pdf) | [MGL-REF-018](../../citations/README.en.md#mgl-ref-018) |
+| Round 413 MGL internal technical review, v0.1.1 | [Web](R55-Round413-Technical-Review.en.md) · [A4 PDF](editions/R55-Round413-Technical-Review-v0.1.1-en.pdf) | [PDF](editions/MGL_Ramsey_R55_Round413_Technical_Review_v0_1_1_ja_20261130.pdf) | [MGL-REF-019](../../citations/README.en.md#mgl-ref-019) |
+
+The internal review covers Corollary 5 and Section 6.1 of the manuscript. The English editions were published on December 1, 2026 (JST). This page will link to the `w009` reproducibility example and the verification materials for the 96 Round 413 groups when their distribution links are ready.
 
 ## About AI-assisted review
 
