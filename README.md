@@ -23,11 +23,14 @@ Masao Gate Labsは、人とAIが互いの尊厳を大切にしながら、安心
 
 ## 研究分野
 
-### ① AIによる査読
+### ① 数学研究・証明検証
 
-AIが数学論文の仮定や証明を検討し、何をどう検算し、どこまで確認できたかを公開します。
+MGLの数学研究と、AIによる公開数学論文の技術査読を掲載します。結果の適用条件と検証した範囲を、資料ごとに示します。
 
-[ナビエ–ストークスの技術査読](themes/math-proof-review/NavierStokes-Technical-Review.ja.md) · [査読目録](themes/math-proof-review/README.md)
+[数学研究・証明検証の目録](themes/math-proof-review/README.md)
+
+- [ラムゼー数 R(5,5) の上界探索・部分証明](themes/math-proof-review/README.md#ramsey-r55)
+- [ナビエ–ストークスの技術査読](themes/math-proof-review/NavierStokes-Technical-Review.ja.md)
 
 ### ② ガバナンス・セキュリティ
 

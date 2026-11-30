@@ -1,10 +1,20 @@
-# Independent Verification of Mathematical Proofs
+# Mathematical Research and Proof Verification
 
 [日本語](README.md) · **English**
 
-Masao Gate Labs · AI-assisted review and verification
+Masao Gate Labs · Mathematics and AI-assisted review
+
+<a name="ramsey-r55"></a>
+
+## The Ramsey number R(5,5) — upper-bound search and partial proof
+
+We investigate whether the edges of the complete graph on 45 vertices can be colored red and blue without a monochromatic complete graph on five vertices. Under fixed neighborhood conditions, we used computational proofs to rule out some configurations. The proof of the general upper bound of 45 is in progress.
+
+Once the distribution links are ready, this section will link to the partial proof, the MGL internal technical review, the reproducible `w009` example, and the verification materials for the 96 groups in Round 413.
 
 ## About AI-assisted review
+
+[Navier–Stokes technical review](NavierStokes-Technical-Review.en.md)
 
 MGL's AI-assisted review uses AI to examine a manuscript's claims, assumptions, arguments, and supporting references, and to record the process and findings. Its ultimate goal is to review the entire target manuscript and assess the validity of each claim and proof.
 
@@ -12,11 +22,11 @@ While verification is in progress, we publish the scope checked so far, the part
 
 The [citation catalogue](../../citations/README.en.md) identifies verification records by bibliographic ID, version, and pinned URL. Together with the review index and links to the original manuscripts in each record, it helps readers understand which manuscript and revision were examined, what was established within the checked scope, and what remains undecided.
 
-This page presents records from MGL's independent research on mathematical manuscripts publicly released by OpenAI.
+The review index below lists MGL's technical reviews of mathematical manuscripts publicly released by OpenAI.
 
 The review index identifies the formats available for each article, including web editions and printable A4 PDFs. It also links to the source manuscripts, verification scope, revision history, citations, and Lean materials corresponding to the manuscript.
 
-Introduction updated 2026-11-11 JST
+Introduction updated 2026-12-01 JST
 
 ## Ask a question or make a proposal
 

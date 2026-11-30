@@ -7,7 +7,7 @@
 | 分野 | 掲載状況 | 紹介 |
 | --- | --- | --- |
 | AIエージェントの実行権限と証跡の検証 | 参照設計・検証計画を公開 | [研究目的と検証計画](agent-authorization-evidence/README.md) · [実行制御と証跡](#実行制御と証跡) |
-| AI査読・検証 | 技術査読を公開 | [数学証明の独立検証・査読目録](math-proof-review/README.md) |
+| 数学研究・証明検証 | 上界探索・技術査読 | [数学研究・証明検証の目録](math-proof-review/README.md) |
 | 左脳コア | 掲載準備中 | — |
 | 経験学習 | 掲載準備中 | — |
 | 右脳β2・演算 | テーマ紹介は準備中。高精度演算機の実運用評価を公開 | [MGL高精度演算機の実運用評価](../reports/precision-engine/MGL-High-Precision-Engine-Family266.md) |

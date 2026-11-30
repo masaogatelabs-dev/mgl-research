@@ -23,11 +23,14 @@ Masao Gate Labs studies how people and AI can share work and research safely whi
 
 ## Research Areas
 
-### ① AI-Led Mathematical Review
+### ① Mathematical Research and Proof Verification
 
-We publish technical reviews in which AI examines the assumptions and proofs in mathematical papers, showing what it checked, how it checked it, and what the review established.
+We share MGL's mathematical research and AI-assisted technical reviews of public mathematics papers. Each record states the conditions for its results and what was checked.
 
-[Navier–Stokes technical review](themes/math-proof-review/NavierStokes-Technical-Review.en.md) · [Review index](themes/math-proof-review/README.en.md)
+[Mathematical research and proof verification index](themes/math-proof-review/README.en.md)
+
+- [The Ramsey number R(5,5) — upper-bound search and partial proof](themes/math-proof-review/README.en.md#ramsey-r55)
+- [Navier–Stokes technical review](themes/math-proof-review/NavierStokes-Technical-Review.en.md)
 
 ### ② AI Governance and Security
 

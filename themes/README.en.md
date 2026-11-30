@@ -7,7 +7,7 @@ For each theme, we share the research objective, the current stage, and the next
 | Area | Publication status | Overview |
 | --- | --- | --- |
 | Verifying AI Agent Authorization and Execution Evidence | Reference design and test plan published | [Research objective and test plan](agent-authorization-evidence/README.en.md) · [Execution Controls and Evidence](#execution-controls-and-evidence) |
-| AI peer review and verification | Technical reviews published | [Mathematical proof verification and review index](math-proof-review/README.en.md) |
+| Mathematical research and proof verification | Upper-bound search and technical reviews | [Mathematical research and proof verification index](math-proof-review/README.en.md) |
 | Left-brain core | In preparation | — |
 | Learning from experience | In preparation | — |
 | Right-brain β2 and computation | Theme overview in preparation. Case study with evaluation results published | [The MGL High-Precision Engine in a technical review](../reports/precision-engine/MGL-High-Precision-Engine-Family266.en.md) |
