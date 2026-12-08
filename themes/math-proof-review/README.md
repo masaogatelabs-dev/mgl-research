@@ -15,7 +15,13 @@ Masao Gate Labs · 数学研究・AI査読
 | ラムゼー数 R(5,5) の上界探索における部分証明 v0.1.5 | [PDF](editions/MGL_Ramsey_R55_Partial_Proof_v0_1_5_20261130.pdf) | [Web](R55-Partial-Proof.en.md) · [A4 PDF](editions/R55-Partial-Proof-v0.1.5-en.pdf) | [MGL-REF-018](../../citations/README.md#mgl-ref-018) |
 | 第413回 MGL内部技術査読 v0.1.1 | [PDF](editions/MGL_Ramsey_R55_Round413_Technical_Review_v0_1_1_ja_20261130.pdf) | [Web](R55-Round413-Technical-Review.en.md) · [A4 PDF](editions/R55-Round413-Technical-Review-v0.1.1-en.pdf) | [MGL-REF-019](../../citations/README.md#mgl-ref-019) |
 
-技術査読の対象は、原稿の系5と第6.1節です。英語版は2026年12月1日公開。再検算用の `w009` と第413回の96群の検証資料は、配布先が確定した時点でここに案内を追加します。
+技術査読の対象は、原稿の系5と第6.1節です。英語版は2026年12月1日公開。
+
+### 第413回の検証データ
+
+[`w009` の追試用ZIP](https://github.com/masaogatelabs-dev/mgl-research/releases/download/r55-round413-verification/MGL_Ramsey_R55_Round413_w009_Direct_Check_20261201.zip) · [96群分のCNF（ZIP）](https://github.com/masaogatelabs-dev/mgl-research/releases/download/r55-round413-verification/MGL_Ramsey_R55_Round413_CNFs_96_20261201.zip) · [再検算手順とSHA-256](https://github.com/masaogatelabs-dev/mgl-research/releases/tag/r55-round413-verification)
+
+`w009` のZIPには、1群のCNF、DRAT証明、Linux x86_64用の検算器が含まれます。96群分のZIPには、同じ子区分 `a90-x1-u126-wb54-hr112` のCNF入力が含まれます。
 
 ## AI査読について
 

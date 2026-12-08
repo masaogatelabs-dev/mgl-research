@@ -15,7 +15,13 @@ We investigate whether the edges of the complete graph on 45 vertices can be col
 | Partial results toward an upper bound for the Ramsey number R(5,5), v0.1.5 | [Web](R55-Partial-Proof.en.md) · [A4 PDF](editions/R55-Partial-Proof-v0.1.5-en.pdf) | [PDF](editions/MGL_Ramsey_R55_Partial_Proof_v0_1_5_20261130.pdf) | [MGL-REF-018](../../citations/README.en.md#mgl-ref-018) |
 | Round 413 MGL internal technical review, v0.1.1 | [Web](R55-Round413-Technical-Review.en.md) · [A4 PDF](editions/R55-Round413-Technical-Review-v0.1.1-en.pdf) | [PDF](editions/MGL_Ramsey_R55_Round413_Technical_Review_v0_1_1_ja_20261130.pdf) | [MGL-REF-019](../../citations/README.en.md#mgl-ref-019) |
 
-The internal review covers Corollary 5 and Section 6.1 of the manuscript. The English editions were published on December 1, 2026 (JST). This page will link to the `w009` reproducibility example and the verification materials for the 96 Round 413 groups when their distribution links are ready.
+The internal review covers Corollary 5 and Section 6.1 of the manuscript. The English editions were published on December 1, 2026 (JST).
+
+### Round 413 verification data
+
+[`w009` replay archive](https://github.com/masaogatelabs-dev/mgl-research/releases/download/r55-round413-verification/MGL_Ramsey_R55_Round413_w009_Direct_Check_20261201.zip) · [CNF inputs for all 96 groups (ZIP)](https://github.com/masaogatelabs-dev/mgl-research/releases/download/r55-round413-verification/MGL_Ramsey_R55_Round413_CNFs_96_20261201.zip) · [Replay instructions and SHA-256 checksums](https://github.com/masaogatelabs-dev/mgl-research/releases/tag/r55-round413-verification)
+
+The `w009` archive includes the CNF and DRAT proof for one group and a Linux x86_64 checker. The 96-group archive contains the CNF inputs for the same child case, `a90-x1-u126-wb54-hr112`.
 
 ## About AI-assisted review
 
